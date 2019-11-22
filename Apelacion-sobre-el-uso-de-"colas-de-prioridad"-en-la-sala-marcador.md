@@ -1,4 +1,4 @@
-**## Colas de prioridad**
+## **Colas de prioridad**
 Las colas de prioridad son una estructura que colecciona elementos, donde a cada elemento se le asocia un valor de prioridad para que se ordene. Con esta estructura es posible que hagamos inserciones de nuevos elementos y consulte la prioridad de los elementos en la cola para insertarse antes de uno de menor prioridad, asì esta estructura nos permite ordenar los datos de mayor a menor para mostrar los mejor 10 puntajes.
 
 # **Listas**
